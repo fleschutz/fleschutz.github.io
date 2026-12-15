@@ -20,5 +20,5 @@ Projekte
 * [GitHub News](GitHub-News/README.md) - Der tägliche GitHub-Überblick (Englisch)
 * [LSS](LSS/README.md) - Lösungen für: x³ + y³ + z³ = n (Englisch)
 * [si-lib](si-lib/README.md) - C++ Library für Physik-Einheiten (Englisch)
-* [PowerShell](https://github.com/PowerShell/README.md) - 600 kostenlose PowerShell-Scripte (Englisch)
+* [PowerShell](https://github.com/fleschutz/PowerShell) - Über 600 kostenlose PowerShell-Scripte (Englisch)
 * [Talk to Windows®](talk2windows/README.md) - Sprachsteuerung für den Windows-Desktop (Englisch)
